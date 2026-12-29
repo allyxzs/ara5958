@@ -1,0 +1,10 @@
+name: ara5958
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Beekeeping & Pollinators Guide — Guide to honey flowers through the year (ARA 5958, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5958:
+    main: src/main.cr
