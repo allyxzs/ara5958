@@ -1,0 +1,33 @@
+{
+ "n": 5958,
+ "name": "Beekeeping & Pollinators Guide",
+ "function": "Guide to honey flowers through the year",
+ "palette": "#ffd670",
+ "layout": "rail",
+ "port": 59580,
+ "defaults": [
+  34.0,
+  8.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  25.5,
+  3.64,
+  15.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (hive tasks)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 18 L92 36 V74 L60 102 L28 74 V36 Z\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M28 55 h64 M44 36 v38 M76 36 v38\" stroke=\"#ffd670\" stroke-width=\"4\"/></svg>"
+}
